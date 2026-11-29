@@ -1,4 +1,4 @@
 h = "hello world!"
 
 for i in h:
-  print(i)
+  print(i, "1")
