@@ -89,3 +89,4 @@ class Model(CustomTorchModelProtocol[Detections]):
         labels = tuple(map(lambda x: categories[int(x)], pred[:, 5].cpu().numpy()))
         scores = pred[:, 4].cpu().numpy()
         return Detections(bboxes, labels, scores)
+
